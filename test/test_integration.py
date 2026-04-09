@@ -64,3 +64,4 @@ class TestShutdown(unittest.TestCase):
 
     def test_exit(self, proc_info):
         launch_testing.asserts.assertExitCodes(proc_info)
+        # update test
